@@ -135,7 +135,6 @@ GuardianGrid addresses these challenges by providing a unified AI-powered platfo
 
 ```text
 GuardianGrid/
-├── .claude/
 ├── GuardianGrid_Proposal.pdf
 ├── README.md
 ├── app.js
